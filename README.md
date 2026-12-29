@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 381 | 31 |
+| 382 | 31 |
 
 ---
 
@@ -14,7 +14,7 @@
 
 - [*special](#special) (4)
 - [2-sat](#2-sat) (1)
-- [Uncategorized](#uncategorized) (48)
+- [Uncategorized](#uncategorized) (49)
 - [binary search](#binary-search) (38)
 - [bitmasks](#bitmasks) (12)
 - [brute force](#brute-force) (69)
@@ -112,6 +112,7 @@
 | 2301A | [Deletion Game](https://codeforces.com/contest/2301/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/AyushAgrawal18/Codeforces/blob/HEAD/2301/A%20-%20Deletion%20Game/solution.cpp) |
 | 2301B | [Eating Contest](https://codeforces.com/contest/2301/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/AyushAgrawal18/Codeforces/blob/HEAD/2301/B%20-%20Eating%20Contest/solution.cpp) |
 | 2301C | [Learning Bitwise Operations](https://codeforces.com/contest/2301/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/AyushAgrawal18/Codeforces/blob/HEAD/2301/C%20-%20Learning%20Bitwise%20Operations/solution.cpp) |
+| 2301D | [Blackboards](https://codeforces.com/contest/2301/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/AyushAgrawal18/Codeforces/blob/HEAD/2301/D%20-%20Blackboards/solution.cpp) |
 | 2304B | [The Last Piece](https://codeforces.com/contest/2304/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/AyushAgrawal18/Codeforces/blob/HEAD/2304/B%20-%20The%20Last%20Piece/solution.cpp) |
 
 ### binary search
