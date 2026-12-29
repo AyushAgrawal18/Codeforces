@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 379 | 31 |
+| 380 | 31 |
 
 ---
 
@@ -14,7 +14,7 @@
 
 - [*special](#special) (4)
 - [2-sat](#2-sat) (1)
-- [Uncategorized](#uncategorized) (46)
+- [Uncategorized](#uncategorized) (47)
 - [binary search](#binary-search) (38)
 - [bitmasks](#bitmasks) (12)
 - [brute force](#brute-force) (69)
@@ -110,6 +110,7 @@
 | 2300B | [Fish Love Bottle](https://codeforces.com/contest/2300/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/AyushAgrawal18/Codeforces/blob/HEAD/2300/B%20-%20Fish%20Love%20Bottle/solution.cpp) |
 | 2300D | [As for Me, I Like Myself Very Much](https://codeforces.com/contest/2300/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/AyushAgrawal18/Codeforces/blob/HEAD/2300/D%20-%20As%20for%20Me%2C%20I%20Like%20Myself%20Very%20Much/solution.cpp) |
 | 2301A | [Deletion Game](https://codeforces.com/contest/2301/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/AyushAgrawal18/Codeforces/blob/HEAD/2301/A%20-%20Deletion%20Game/solution.cpp) |
+| 2301B | [Eating Contest](https://codeforces.com/contest/2301/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/AyushAgrawal18/Codeforces/blob/HEAD/2301/B%20-%20Eating%20Contest/solution.cpp) |
 | 2304B | [The Last Piece](https://codeforces.com/contest/2304/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/AyushAgrawal18/Codeforces/blob/HEAD/2304/B%20-%20The%20Last%20Piece/solution.cpp) |
 
 ### binary search
